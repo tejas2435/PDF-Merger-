@@ -1,0 +1,48 @@
+.main{
+    justify-self: center;
+    background-color: lightseagreen;
+    padding: 100px 0px;
+    width: 100%;
+}
+.head{
+    justify-self: center;
+}
+.form-group{
+    display: grid;
+    justify-self: center;
+    font-size: larger;
+}
+.navbar-brand{
+    justify-items: center;
+}
+.btn{
+    margin-top: 2rem;
+    padding: 10px;
+    background-color: white;
+    border-radius:10px;
+    font-size: larger;
+}
+.btn:hover {
+    background-color: #e03737; 
+    color: white;             
+    opacity: 1;               
+  }
+.form-control-file:hover{
+        cursor: pointer;
+}
+.show{
+    padding-top: 20px;
+    display: none;
+    width: 100%;
+    background-color: rgb(244, 218, 184);
+}
+#pdfFrame{
+    height: 700px;
+    width: 100rem;
+}
+.display{
+    padding-top: 1rem;
+    justify-self: center;
+}
+
+
